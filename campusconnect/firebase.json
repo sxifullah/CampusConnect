@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "campusconnect-f35a4",
+          "appId": "1:70984703636:android:abaaaba50ae2eb8fc29e81",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "campusconnect-f35a4",
+          "configurations": {
+            "android": "1:70984703636:android:abaaaba50ae2eb8fc29e81",
+            "ios": "1:70984703636:ios:07629d8893fb3e61c29e81",
+            "macos": "1:70984703636:ios:07629d8893fb3e61c29e81",
+            "web": "1:70984703636:web:77b2c157b3d03f0fc29e81",
+            "windows": "1:70984703636:web:1846c5ef650ea1fec29e81"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

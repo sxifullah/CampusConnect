@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "campusconnect-f35a4",
+  "private_key_id": "60803d759f8bd46006b9bcaf7e0f5a44100c3bd1",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCL0+hfUwDtyxcR\ng5k4aP+h6Tv+g8x+cKceZyoDuvGqEZsznuzqdS87W78Yrm0j9LOdixKIhZ1tO+x7\nL2mWT6kK4tU0kvjPXzepuuC3ZhqpyfLu4sf31Oh8wUF4FR21klbvPVZYADX/xDle\nb3Phq6ouAxg3RZaqT3ofQ0InGMCZnEhZJJDqP1FciuyYbviP1vbjZaJvgrExmqOM\nX3Cl1TUDzmbe4ILJd5PqER95zDtoP+3J3T7dNx/PhAGiVq9ZZfT715Yqf5ZKpqsn\n53chJUdibxzV5opwAHUsdrAbwq4faUZvkPh6oVEr7ckB06EYgHA4nTHL6uoGptcU\n9kLY/EeFAgMBAAECggEAQzm/5CifbzQvpJN9FGJi2OCuH+kU5YtaxaK6z+1Op8Hs\nOM7FP9nUOfkbsI2X2mwY+Pr2j52RuQVQ5k6+uG4XKy0wbSTmK6kvNVKsHHCiDBSU\nUCbHFk+N8QDm7YlVbcjsM/xs6UU8sPmRzWXPNGXYnWOOfnBeBgbNA3/OK8baPl9v\neAB7uDsAJnafU4kyGOAPhE51gJj6iqtF6r6L4QJb0zJ28mO/fqgHAxJUD1NNuSEX\nOQy7I2ZY/cl1Z1blspi908bGTuNr2nClWSV2mRN9yPoGS4LWYQ3GtupmCg2uRuok\ngP4fzaSLKXktq3cZxP/gY6K/7iPh1z5dmoKfQLbWFwKBgQC/B5VD1hyV5hNwcuoZ\nW0oX/FQxiaEfqg4V/5bvjQbK+VXmGUN+gVganJBE728u7bkFCOM2fGpvrBUt0f1P\nLYMtawe2I4eorKan74VqLNKjnCi60bYelUkLBnU0a+a28BG4+vPBG7te3rVz2oj+\nZyY9n4HGVE/PvwnM4Ehn+t1oKwKBgQC7YlJUsq5ajfpImwxLes/r4xlv9pHRhfEb\n1MXysoFPsRZoPHo7OwBQW2f5eGaSEzrarjeIJLqhru2JOdGT3Y8uHNJYJ65bMoeF\nAuxkvQZWPnNFKCTzMrHLTqYuYUQvA39JmrKzLJIJBLc4bE0j3jdcBKZYVpm1m8W8\n+gEM+X4HDwKBgDZKr2+CMMmhhDDXWBUwztQWUM9rcDGRoUM7Suh2SlHxnyowT/Bq\nTmHx0UbmTdEmmwkFR546qf1nCPXm0nloU/nai2yGmI2l1A+ykVZlus/pF+JQq9Px\nVbsecL0fVYj0nfTWzeQ6P3xtC2EL4Rd8tW+aH8YAPFas0to5fBqhP7/VAoGADgtg\ngFikGMVrbOWyFjYuP0/WKD4iz8FqQNvBul8GsiJju4xM3QOfEmbHdDtB9NDcKGfG\nYb3e/x9NTmu2+Y4xnRMr8M+Ike1HmwCNFz/TqcMkgJpxqoiyKrrKWc+QfLWWZL3j\nhupgR6zCzsfPQFD3dT4j+ZsECkiSmYdjbMWGXKECgYB0e4tn/FWBp8wlJr1uXQHU\nMgDdqUlFLIPw7T4I5CJUAPEj7jTqcs6b3SjnMZpSije9x3sA352qg8NKvzTy8Hgv\n334ejCuD/tvWBUP/cjQtWbBOhQejk7SxCK/rbyg5+LXosZKeDKGWgxg1GRSfrZ2t\nEUpl8i82whW95IN19nnUtw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@campusconnect-f35a4.iam.gserviceaccount.com",
+  "client_id": "116942151350199280213",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40campusconnect-f35a4.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
